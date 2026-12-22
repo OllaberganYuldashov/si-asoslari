@@ -2,7 +2,7 @@
 
 O.E. Yuldashov, S.N. Ro‘zimboyeva. «Sun’iy intellekt asoslari» o‘quv qo‘llanmasi (SIA1406, 60610100 – Axborot tizimlari va texnologiyalari, 4-semestr). Abu Rayhon Beruniy nomidagi Urganch davlat universiteti, 2026.
 
-Har bir daftar o‘quv dasturidagi bitta amaliy mashg‘ulotga mos keladi. Daftardagi listing raqamlari qo‘llanmadagi raqamlar bilan bir xil, natijalar esa qo‘llanmada keltirilgan natijalar bilan mos.
+Har bir daftar o‘quv dasturidagi bitta amaliy mashg‘ulotga mos keladi. Daftardagi listing raqamlari qo‘llanmadagi raqamlar bilan bir xil, natijalar esa qo‘llanmada keltirilgan natijalar bilan mos. «Qo‘shimcha» deb belgilangan kataklarda qo‘llanmaga kiritilmagan qo‘shimcha misollar berilgan.
 
 ## Foydalanish
 

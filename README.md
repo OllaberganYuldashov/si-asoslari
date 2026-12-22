@@ -9,7 +9,7 @@ O.E. Yuldashov, S.N. Ro‘zimboyeva. «Sun’iy intellekt asoslari» o‘quv qo�
 | [qollanma](qollanma) | O‘quv qo‘llanmaning to‘liq PDF fayli va muqova rasmlari |
 | [maruzalar](maruzalar) | 15 ta ma’ruza mavzusi, har biri alohida PDF (M01–M15) |
 | [amaliy](amaliy) | 19 ta amaliy mashg‘ulot, har biri alohida PDF (A01–A19) |
-| [mustaqil](mustaqil) | Amaliy mashg‘ulotlarning mustaqil topshiriqlari va mustaqil ta’lim uchun 24 ta loyiha ([Mustaqil_ish_loyihalari.pdf](mustaqil/Mustaqil_ish_loyihalari.pdf)) |
+| [mustaqil](mustaqil) | Amaliy mashg‘ulotlarning mustaqil topshiriqlari, har biri alohida PDF |
 | [colab](colab) | Amaliy mashg‘ulotlar uchun Google Colab daftarlari (A01–A19), natijalari bilan |
 | [taqdimotlar](taqdimotlar) | Ma’ruza taqdimotlari (tayyorlanmoqda) |
 

@@ -9,8 +9,8 @@ O.E. Yuldashov, S.N. Ro‘zimboyeva. «Sun’iy intellekt asoslari» o‘quv qo�
 | [qollanma](qollanma) | O‘quv qo‘llanmaning to‘liq PDF fayli va muqova rasmlari |
 | [maruzalar](maruzalar) | 15 ta ma’ruza mavzusi, har biri alohida PDF (M01–M15) |
 | [amaliy](amaliy) | 19 ta amaliy mashg‘ulot, har biri alohida PDF (A01–A19) |
-| [mustaqil](mustaqil) | Mustaqil topshiriqlar: variantlar, ish tartibi, nazorat natijasi va baholash mezoni |
-| [colab](colab) | Amaliy mashg‘ulotlar uchun Google Colab daftarlari (A01–A19) |
+| [mustaqil](mustaqil) | Amaliy mashg‘ulotlarning mustaqil topshiriqlari va mustaqil ta’lim uchun 24 ta loyiha ([Mustaqil_ish_loyihalari.pdf](mustaqil/Mustaqil_ish_loyihalari.pdf)) |
+| [colab](colab) | Amaliy mashg‘ulotlar uchun Google Colab daftarlari (A01–A19), natijalari bilan |
 | [taqdimotlar](taqdimotlar) | Ma’ruza taqdimotlari (tayyorlanmoqda) |
 
 ## Ma’ruzalar
@@ -61,5 +61,4 @@ Bitta ma’ruzaga ikkita amaliy mashg‘ulot to‘g‘ri kelganda mustaqil topsh
 
 ## Colab daftarlaridan foydalanish
 
-Qo‘llanmadagi QR kod yoki yuqoridagi «Open in Colab» belgisi daftarni to‘g‘ridan-to‘g‘ri Google Colabda ochadi. Barcha kataklarni ishga tushirish uchun «Runtime → Run all» buyrug‘i tanlanadi. O‘zgartirishlarni saqlash uchun «File → Save a copy in Drive» buyrug‘i bilan nusxa olinadi.
-
+Qo‘llanmadagi QR kod yoki yuqoridagi «Open in Colab» belgisi daftarni Google Colabda ochadi. Daftarlar oldindan ishga tushirilgan: har bir kod bo‘lagi oldida u nima qilishi tushuntirilgan, ostida esa natijasi ko‘rinib turadi. Kodni o‘zgartirib ishlatish uchun «File → Save a copy in Drive» buyrug‘i bilan nusxa olinadi va «Runtime → Run all» tanlanadi.

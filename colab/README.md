@@ -6,8 +6,8 @@ Har bir daftar o‘quv dasturidagi bitta amaliy mashg‘ulotga mos keladi. Dafta
 
 ## Foydalanish
 
-1. Qo‘llanmadagi QR kodni skanerlang yoki quyidagi jadvaldan «Open in Colab» havolasini bosing.
-2. O‘zgartirishlarni saqlash uchun «File → Save a copy in Drive» buyrug‘i bilan nusxa oling.
+1. Qo‘llanmadagi QR kodni skanerlang yoki quyidagi jadvaldan «Open in Colab» havolasini bosing. Daftar oldindan ishga tushirilgan: har bir kod bo‘lagining izohi va natijasi ko‘rinib turadi.
+2. Kodni o‘zgartirib ishlatish uchun «File → Save a copy in Drive» buyrug‘i bilan nusxa oling.
 3. «Runtime → Run all» buyrug‘i bilan barcha kataklarni ishga tushiring.
 
 Kodlar Python 3, NumPy, matplotlib, scikit-learn va PyTorch kutubxonalarida yozilgan; bularning barchasi Colabda oldindan o‘rnatilgan. «Tayyorlov» kataklari oldingi amaliy mashg‘ulot kodini takrorlaydi, shuning uchun har bir daftar mustaqil ishlaydi.
